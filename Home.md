@@ -18,7 +18,7 @@ Battery Health : Full charge with 2270mAh, 66% to 3400mAh as new.
 "Airplane mode" after 8 hours of running,  36% battery remain.
 
 ## Test 2 
-"Airplane mode" with Bluetooth on, 20% battery remain.
+"Airplane mode" with Bluetooth on after 8 hours, 20% battery remain.
 
 ## Full network access
 Well if you are in team-fly and keep Phone network active, it would consuming much more power, a power bank is required. One 10000mAh power bank could gives you 12~24 hours live tracking flight depends on your network.
