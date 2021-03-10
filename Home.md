@@ -12,7 +12,7 @@ XCMania come with auto power save feature in flight.
 
 ## Test Device 
 XiaoMi 8
-Battery Health : Full charge with 2270mAh, 66% to 3400mAh as new.
+Battery Health:  80% to new phone.
 
 ## Test 1
 "Airplane mode" after 8 hours of running,  36% battery remain.
