@@ -23,4 +23,17 @@ Battery Health:  80% to new phone.
 ## Full network access
 Well if you are in team-fly and keep Phone network active, it would consuming much more power, a power bank is required. One 10000mAh power bank could gives you 12~24 hours live tracking flight depends on your network.
 
+# External Varios
+
+## Supported varios 
+- XCTracer 
+- Skydrop
+- leGpsBip
+- DIY Vario based on JDY,rn4871,standard UART BLE Chip
+
+## Varios not supported yet
+
+- Flytec Sensebox
+- Renschler
+
 
