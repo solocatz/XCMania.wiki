@@ -29,7 +29,8 @@ Well if you are in team-fly and keep Phone network active, it would consuming mu
 - XCTracer 
 - Skydrop
 - leGpsBip
-- DIY Vario based on JDY,rn4871,standard UART BLE Chip
+- Bluesky vario
+- Other Varios (include DIY Vario) based on JDY,rn4871,standard UART BLE Chip
 
 ## Varios not supported yet
 
