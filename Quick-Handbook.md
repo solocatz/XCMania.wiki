@@ -3,21 +3,12 @@
 XCMania maybe the most power consuming and calculation density paraglider/hang-glider computer ever produced. Yes, multi-Core CPU and 3D GPU on your phone would be utilized on flight.
 
 # Power Consuming
-Many people use E-Ink & black-white LCD device just for power saving. You are right to do that years ago but not today.
-XCMania come with auto power save feature in flight.
 
-## Test Device 
-XiaoMi 8
-Battery Health:  80% to new phone.
-
-## Test 1
-"Airplane mode" after 8 hours of running,  36% battery remain.
-
-## Test 2 
-"Airplane mode" with Bluetooth on after 8 hours, 20% battery remain.
+## Airplane mode
+If you fly solo, consider turn your phone into Airplane mode, with Bluetooth turn on if you have a external Bluetooth vario. This will extends battery life 3x times. 
 
 ## Full network access
-Well if you are in team-fly and keep Phone network active, it would consuming much more power, a power bank is required. One 10000mAh power bank could gives you 12~24 hours live tracking flight depends on your network.
+When using team-fly phone network is activated, a power bank is required for long flights.
 
 # External Varios
 
