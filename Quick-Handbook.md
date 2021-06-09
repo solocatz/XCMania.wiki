@@ -2,6 +2,28 @@
 
 XCMania maybe the most power consuming and calculation density paraglider/hang-glider computer ever produced. Yes, multi-Core CPU and 3D GPU on your phone would be utilized on flight.
 
+
+# NavBoxes
+
+## Glide Ratio
+* Glide Ratio based on average lift
+* Back ground color of Glide Ratio is speed-bar suggestion indicator
+* When pilot in a lift, this box shows Average Lift
+
+## Glide Gain/Lose
+* Alt gain/lose since last circle climb
+
+## Open Distance Speed
+* this value  = Dist from Takeoff / Flight Time
+
+# Alt Bar
+## When thermaling, blue bar show alt gain
+![Alt Gain](https://github.com/solocatz/XCMania/blob/master/img/current-thermal.png)
+
+## Last Thermal Gain
+![Last Thermal](https://github.com/solocatz/XCMania/blob/master/img/last-thermal.png)
+
+
 # Power Consuming
 
 ## Airplane mode
