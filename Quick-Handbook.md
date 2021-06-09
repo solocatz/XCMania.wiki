@@ -23,9 +23,25 @@ XCMania maybe the most power consuming and calculation density paraglider/hang-g
 ## Last Thermal Gain
 ![Last Thermal](https://github.com/solocatz/XCMania/blob/master/img/last-thermal.png)
 
+## Glide Cost
+![Glide lose](https://github.com/solocatz/XCMania/blob/master/img/glide-alt-lose.png)
+
+## Air Space Above you
+![Airspace Above](https://github.com/solocatz/XCMania/blob/master/img/as-above.png)
+## Air Space Below you
+![Airspace Below](https://github.com/solocatz/XCMania/blob/master/img/as-under.png)
+## Air Space violation
+![in airspace](https://github.com/solocatz/XCMania/blob/master/img/in-as.png)
+
+# Sun Timezone
+
+Political timezone is confusing when you review flights from large scale countries. That why XCMania introduce Sun Timezone to all flight review.
+
+# Map Storage
+
+Any map you browsed will be stored to your phone for offline usage.
 
 # Power Consuming
-
 ## Airplane mode
 If you fly solo, consider turn your phone into Airplane mode, with Bluetooth turn on if you have a external Bluetooth vario. This will extends battery life 3x times. 
 
